@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Raleway:wght@400;500;600&display=swap');
+
+@font-face {
+        font-family: 'Pricedown';
+        src: url('https://assets.codepen.io/t-1003/pricedown.woff2') format('woff2');
+        font-weight: normal;
+        font-style: normal;
+}
+
+@font-face {
+        font-family: 'Bank Gothic';
+        src: url('https://db.onlinewebfonts.com/t/157c6cc36dd65b1b2adc9e7f3329c761.woff2') format('woff2');
+        font-weight: normal;
+        font-style: normal;
+}
+
+html {
+        font-size: 10px;
+        overflow-x: hidden;
+}
+body {
+        background: var(--lightGreen-2);
+        overflow-x: hidden;
+        visibility: hidden;
+        position: relative;
+}
+body::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('./images/gta-sa-bg.webp');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        filter: blur(8px);
+        z-index: -2;
+}
+body::after {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(10, 10, 20, 0.6);
+        z-index: -1;
+}
+section {
+        padding: 100px 0;
+}
+@media only screen and (max-width: 767px) {
+        section {
+                padding: 50px 0;
+        }
+}
+.container {
+        max-width: 1200px;
+        width: 90%;
+        margin: 0 auto;
+}
+:root {
+        --green-1: #ff6ead;
+        --green-2: #ffa500;
+        --lightGreen-1: #1a1a2e;
+        --lightGreen-2: rgba(26, 26, 46, 0.85);
+        --black-1: #0f0f1e;
+        --black-2: #16213e;
+        --black-3: #6a5acd;
+        --white-1: #ffffff;
+        --yellow-gta: #FFE88C;
+        --pink-gta: #ff6ead;
+}
+img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+}
+h1 {
+        font-family: 'Pricedown', sans-serif;
+        color: var(--yellow-gta);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+}
+h2 {
+        font-family: 'Bank Gothic', sans-serif;
+        color: var(--yellow-gta);
+        text-transform: uppercase;
+}
+h3,
+h4 {
+        font-family: 'Bank Gothic', sans-serif;
+        color: var(--white-1);
+}
+p {
+        font-family: Raleway;
+        font-weight: 400;
+        line-height: 1.4em;
+        font-size: 1.8rem;
+        color: var(--white-1);
+}
+a {
+        display: inline-block;
+        text-decoration: none;
+}
